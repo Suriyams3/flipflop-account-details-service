@@ -1,0 +1,23 @@
+type Query {
+    getCustomerProfile(accountNumber: String!): ProfileDetails
+}
+
+type ProfileDetails {
+    accountNumber: String!
+    firstName: String!
+    lastName: String!
+    age: Int!
+    sex: String
+    maritalStatus: String
+    address: String
+    phoneNumber: String!
+    accountDetails: AccountDetails # Nested object relationship
+}
+
+type AccountDetails {
+    accountNumber: String!
+    accountBalance: Float!
+    accountOpenDate: String!
+    debitCardNumber: String
+    debitCardExpiryDate: String
+}
